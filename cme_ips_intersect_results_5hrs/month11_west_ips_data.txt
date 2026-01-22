@@ -1,0 +1,6 @@
+# IPS Data for Month 11, Direction: WEST
+# Total IPS observations: 1
+# Columns: IPS_Index Source_Name DateTime MJD Elongation RA DEC
+#          (idx)     (str)       (datetime)           (days)  (deg)      (deg) (deg)
+#====================================================================================================
+   502 3C298           2025-11-03 15:48:00  60982.429167   -21.88  214.7841    6.4763

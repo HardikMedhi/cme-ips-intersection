@@ -1,0 +1,9 @@
+# Detailed CME-IPS Intersection Data for Month 11, Direction: WEST
+# Total intersections: 1
+#
+# This file combines CME and IPS information for each intersection event.
+#
+# Columns:
+#   CME_Index IPS_Index Duration_h TimeDiff_h CME_DateTime IPS_DateTime CME_PA CME_DA CME_Vel IPS_Source IPS_Elong IPS_RA IPS_DEC
+#======================================================================================================================================================
+     0    502   60.4701   57.4981 2025-11-01 00:48:07  2025-11-03 15:48:00   404.00  118.00   212.00 3C298             -21.88  214.7841    6.4763

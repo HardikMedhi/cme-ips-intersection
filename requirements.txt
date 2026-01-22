@@ -1,0 +1,17 @@
+# CME-IPS Intersection Analysis Requirements
+
+# Core scientific computing packages
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+
+# Astronomy packages
+astropy>=5.0
+astroquery>=0.4.6
+
+# Visualization and progress tracking
+tqdm>=4.62.0
+
+# Optional: For Jupyter notebook support
+# jupyter>=1.0.0
+# matplotlib>=3.4.0

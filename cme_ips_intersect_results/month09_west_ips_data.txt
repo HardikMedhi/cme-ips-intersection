@@ -1,0 +1,7 @@
+# IPS Data for Month 9, Direction: WEST
+# Total IPS observations: 2
+# Columns: IPS_Index Source_Name DateTime MJD Elongation RA DEC
+#          (idx)     (str)       (datetime)           (days)  (deg)      (deg) (deg)
+#====================================================================================================
+    69 3C190           2025-09-13 11:36:59  60931.254861   -51.08  120.3898   14.2452
+   224 3C237           2025-09-21 12:03:00  60939.272917   -27.11  152.0002    7.5047

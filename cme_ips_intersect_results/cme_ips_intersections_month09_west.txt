@@ -1,0 +1,6 @@
+# CME-IPS Intersection Results
+# Month: 9, Elongation: WEST
+# Columns: CME_Index IPS_Index Duration_Hours Time_Diff_Hours
+73 69 87.1534 87.5147
+166 224 88.9739 88.7481
+185 224 67.9132 67.3478

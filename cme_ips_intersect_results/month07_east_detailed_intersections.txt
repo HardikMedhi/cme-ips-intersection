@@ -1,0 +1,11 @@
+# Detailed CME-IPS Intersection Data for Month 7, Direction: EAST
+# Total intersections: 3
+#
+# This file combines CME and IPS information for each intersection event.
+#
+# Columns:
+#   CME_Index IPS_Index Duration_h TimeDiff_h CME_DateTime IPS_DateTime CME_PA CME_DA CME_Vel IPS_Source IPS_Elong IPS_RA IPS_DEC
+#======================================================================================================================================================
+    89    194   60.5006   60.7314 2025-07-08 00:24:07  2025-07-10 18:37:59    36.00   19.00   642.00 3C216              30.93  137.3896   42.8962
+   197     60   20.0097   20.3647 2025-07-18 12:24:07  2025-07-19 14:16:00   124.00   45.00   273.00 3C190               6.80  120.3898   14.2452
+   268    398   73.9142   74.3980 2025-07-27 11:36:07  2025-07-30 19:29:59    37.00   59.00   601.00 3C286              66.51  202.7845   30.5092

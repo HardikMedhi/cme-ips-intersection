@@ -1,0 +1,7 @@
+# CME Data for Month 7, Direction: WEST
+# Total CME events: 2
+# Columns: CME_Index Date Time DateTime NFrame PA DA Velocity Acceleration
+#          (idx)     (str) (str) (datetime)   (int) (deg) (deg) (km/s)  (m/s^2)
+#====================================================================================================
+   248 2025/07/25   00:48:07 2025-07-25 00:48:07       4  239.00   34.00   149.00      10.40
+   249 2025/07/25   02:48:08 2025-07-25 02:48:08      15  235.00   37.00   151.00       5.50

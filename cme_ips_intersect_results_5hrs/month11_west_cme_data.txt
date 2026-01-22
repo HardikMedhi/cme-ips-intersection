@@ -1,0 +1,6 @@
+# CME Data for Month 11, Direction: WEST
+# Total CME events: 1
+# Columns: CME_Index Date Time DateTime NFrame PA DA Velocity Acceleration
+#          (idx)     (str) (str) (datetime)   (int) (deg) (deg) (km/s)  (m/s^2)
+#====================================================================================================
+     0 2025/11/01   00:48:07 2025-11-01 00:48:07       2  404.00  118.00   212.00       0.00

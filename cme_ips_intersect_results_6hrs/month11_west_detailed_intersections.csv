@@ -1,0 +1,2 @@
+cme_index,ips_index,duration_hours,time_diff_hours,cme_datetime,cme_date,cme_time,cme_pa,cme_da,cme_vel,cme_acc,cme_nframe,ips_datetime,ips_source_name,ips_mjd,ips_elongation,ips_ra,ips_dec
+0,439,60.4701,57.4981,2025-11-01 00:48:07,2025/11/01,00:48:07,404.0,118.0,212.0,0.0,2.0,2025-11-03 15:48:00,3C298,60982.429167,-21.8764384149816,214.784084,6.476334

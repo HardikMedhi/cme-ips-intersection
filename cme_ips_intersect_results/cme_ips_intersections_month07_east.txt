@@ -1,0 +1,6 @@
+# CME-IPS Intersection Results
+# Month: 7, Elongation: EAST
+# Columns: CME_Index IPS_Index Duration_Hours Time_Diff_Hours
+89 194 60.5006 60.7314
+197 60 20.0097 20.3647
+268 398 73.9142 74.3980

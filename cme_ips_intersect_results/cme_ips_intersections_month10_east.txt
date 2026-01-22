@@ -1,0 +1,8 @@
+# CME-IPS Intersection Results
+# Month: 10, Elongation: EAST
+# Columns: CME_Index IPS_Index Duration_Hours Time_Diff_Hours
+26 546 56.7221 56.5314
+68 543 71.2032 70.8311
+80 543 51.9480 52.6314
+355 526 66.3182 67.3147
+355 545 66.3227 67.1981
